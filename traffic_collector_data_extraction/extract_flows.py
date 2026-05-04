@@ -1,7 +1,7 @@
 import pyshark
 import pandas as pd
 
-pcap_file = "traffic_portscan_attack.pcapng"
+pcap_file = "traffic_http_burst.pcapng"
 
 print("Loading PCAP...")
 
@@ -265,7 +265,7 @@ df = pd.DataFrame(data, columns=[
 # ------------------------------------------------------------
 # SAVE OUTPUT
 # ------------------------------------------------------------
-df.to_csv("with_attack_21_features_final.csv", index=False)
+df.to_csv("http_burst_attack_21_features_final.csv", index=False)
 
 print("DONE → cicids_21_features_final.csv created")
 print("Flows:", len(df))
