@@ -19,17 +19,17 @@ from datetime import datetime
 # ------------------------------------------------------------
 # CONFIGURATION — adjust paths if needed
 # ------------------------------------------------------------
-
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Where CICFlowMeter saves its daily CSV files
-CICFLOW_DATA_DIR = r'C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\target\data\daily'
+CICFLOW_DATA_DIR = os.path.join(BASE_DIR, 'CICFlowMeter', 'target', 'data', 'daily')
 
 # Where we save our predictions database
-DATABASE_DIR = r'C:\Users\Lenovo\Desktop\Project\AI-based-IDS\database'
+DATABASE_DIR = os.path.join(BASE_DIR, 'database')
 
 # Where the model files are
-MODEL_PATH   = r'C:\Users\Lenovo\Desktop\Project\AI-based-IDS\ai_model\random_forest_model.pkl'
-SCALER_PATH  = r'C:\Users\Lenovo\Desktop\Project\AI-based-IDS\ai_model\scaler.pkl'
-ENCODER_PATH = r'C:\Users\Lenovo\Desktop\Project\AI-based-IDS\ai_model\label_encoder.pkl'
+MODEL_PATH = os.path.join(BASE_DIR, 'ai_model', 'random_forest_model.pkl')
+SCALER_PATH = os.path.join(BASE_DIR, 'ai_model', 'scaler.pkl')
+ENCODER_PATH = os.path.join(BASE_DIR, 'ai_model', 'label_encoder.pkl')
 
 # How often to check for new rows (seconds)
 POLL_INTERVAL = 3

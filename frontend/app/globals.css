@@ -1,0 +1,197 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@tailwind utilities;
+
+
+/* ============================================================
+   CYBER IDS THEME (SOC DASHBOARD STYLE)
+============================================================ */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+:root {
+  /* Backgrounds */
+  --background: #1B1B1F;
+  --foreground: #E4E4E7;
+  --card: #2A2A2E;
+  --card-foreground: #E4E4E7;
+  --popover: #2A2A2E;
+  --popover-foreground: #E4E4E7;
+
+  /* Primary neon cyan */
+  --primary: #00D4FF;
+  --primary-foreground: #0A0A0C;
+
+  /* UI colors */
+  --secondary: #3A3A40;
+  --secondary-foreground: #E4E4E7;
+  --muted: #27272B;
+  --muted-foreground: #A1A1AA;
+  --accent: #00D4FF;
+  --accent-foreground: #0A0A0C;
+
+  /* Alerts */
+  --destructive: #DC2626;
+  --success: #10B981;
+  --warning: #F59E0B;
+
+  /* Borders */
+  --border: #3A3A40;
+  --input: #27272B;
+  --ring: #00D4FF;
+
+  --radius: 0.5rem;
+}
+
+/* ============================================================
+   BASE STYLES
+============================================================ */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* ============================================================
+   CYBER GRID (IMPROVED SOC STYLE)
+============================================================ */
+
+.cyber-grid {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    rgba(0, 212, 255, 0.08) 1px,
+    transparent 0
+  );
+  background-size: 40px 40px;
+}
+
+/* ============================================================
+   GLASS EFFECT (IMPORTANT FOR UI)
+============================================================ */
+
+.glass {
+  background: rgba(42, 42, 46, 0.6);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+}
+
+/* ============================================================
+   GLOW EFFECTS
+============================================================ */
+
+.cyber-glow {
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3),
+              0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+.cyber-glow-text {
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+/* Neon pulse animation */
+@keyframes neon-pulse {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.6);
+  }
+}
+
+.neon-pulse {
+  animation: neon-pulse 2s infinite;
+}
+
+/* ============================================================
+   SCAN LINE (SOC MONITOR EFFECT)
+============================================================ */
+
+@keyframes scan-line {
+  0% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+/* ============================================================
+   FLOAT ANIMATION (PARTICLES)
+============================================================ */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-20px);
+    opacity: 0.6;
+  }
+}
+
+/* ============================================================
+   FLICKER EFFECT (OPTIONAL BUT NICE)
+============================================================ */
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.flicker {
+  animation: flicker 3s infinite;
+}
+
+/* ============================================================
+   SCROLLBAR (CYBER STYLE)
+============================================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
