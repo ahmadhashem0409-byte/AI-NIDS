@@ -1,0 +1,48 @@
+2026-05-26 01:53:56 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:02:45 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:04:40 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:09:17 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:10:45 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:12:21 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:12:26 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:12:44 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:12:45 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:12:52 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:12:55 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:13:07 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:13:10 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:13:16 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:13:17 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 02:20:23 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 02:25:02 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 17:42:46 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 17:44:14 INFO  cic.cs.unb.ca.flow.ui.FlowMonitorPane    path:C:\Users\Lenovo\Desktop\Project\AI-based-IDS\CICFlowMeter\data\daily\2026-05-26_Flow.csv
+2026-05-26 18:06:49 INFO  cic.cs.unb.ca.jnetpcap.worker.TrafficFlowWorker    Pcap is listening...
+2026-05-26 18:06:50 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 2 flow
+2026-05-26 18:06:50 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 4 flow
+2026-05-26 18:06:51 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:06:52 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 20 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 20 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 20 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 19 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:52 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:57 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 24 flow
+2026-05-26 18:06:58 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:06:58 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 25 flow
+2026-05-26 18:06:58 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 25 flow
+2026-05-26 18:06:58 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 25 flow
+2026-05-26 18:06:58 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagRST current has 24 flow
+2026-05-26 18:06:58 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 23 flow
+2026-05-26 18:07:25 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:07:25 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 31 flow
+2026-05-26 18:07:25 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:07:25 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 33 flow
+2026-05-26 18:07:41 INFO  cic.cs.unb.ca.jnetpcap.FlowGenerator    Forward flow closed due to FIN Flag
+2026-05-26 18:07:41 DEBUG cic.cs.unb.ca.jnetpcap.FlowGenerator    FlagFIN current has 33 flow

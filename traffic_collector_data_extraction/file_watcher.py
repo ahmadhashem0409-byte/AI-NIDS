@@ -180,8 +180,12 @@ def process_rows(new_rows):
     output['Flow Duration']  = new_rows['Flow Duration'].values
     output['Flow Bytes/s']   = new_rows['Flow Bytes/s'].values
     output['Prediction']  = predictions_named
+    # Binary classification — simplify prediction to BENIGN or Attack
+    output['Prediction'] = output['Prediction'].apply(
+    lambda x: 'BENIGN' if x == 'BENIGN' else 'Attack'
+    )
     output['Confidence']  = confidence_scores.round(4)
-    output['Is_Attack']   = output['Prediction'] != 'BENIGN'
+    output['Is_Attack'] = output['Prediction'] == 'Attack'
 
     # Step 9: append to today's predictions CSV
     # mode='a' = append (don't overwrite existing rows)
