@@ -9,30 +9,110 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Shield, Eye, EyeOff, Lock, User, AlertCircle } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
+
 export default function LoginPage() {
+
   const router = useRouter()
+
   const [showPassword, setShowPassword] = useState(false)
+
   const [isLoading, setIsLoading] = useState(false)
+
   const [error, setError] = useState('')
+
   const [email, setEmail] = useState('')
+
   const [password, setPassword] = useState('')
 
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault()
-    setError('')
-    setIsLoading(true)
+  // =========================
+  // FORM VALIDATION
+  // =========================
 
-    // Simulate login
-    await new Promise((resolve) => setTimeout(resolve, 1500))
+  const validateForm = () => {
 
-    if (email && password) {
-      router.push('/')
-    } else {
-      setError('Please enter your credentials')
-      setIsLoading(false)
+    const cleanEmail = email.trim()
+
+    const cleanPassword = password.trim()
+    if (!cleanEmail) {
+      return "Email is required"
     }
+
+    const emailRegex =
+      /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+    if (!emailRegex.test(cleanEmail)) {
+
+      return "Please enter a valid email address"
+    }
+
+    if (!cleanPassword) {
+      return "Password is required"
+    }
+    if (cleanPassword.length < 8) {
+      return "Password must contain at least 8 characters"
+    }
+
+    return ""
+
   }
 
+  // =========================
+  // LOGIN SUBMIT
+  // =========================
+  const handleSubmit = async (e: React.FormEvent) => {
+
+    e.preventDefault()
+    setError("")
+
+    const validationError = validateForm()
+
+    if (validationError) {
+      setError(validationError)
+      return
+    }
+    setIsLoading(true)
+
+    try {
+      const response = await fetch("/api/login", {
+        method:"POST",
+        headers:{
+          "Content-Type":"application/json"
+        },
+
+        body:JSON.stringify({
+          email: email.trim(),
+          password: password.trim()
+        })
+
+      })
+      const data = await response.json()
+
+      if(data.success){
+        localStorage.setItem(
+          "auth",
+          "true"
+        )
+        router.push("/dashboard")
+
+      }
+      else{
+        setError(
+          data.message || "Invalid email or password"
+        )
+      }
+
+    }
+    catch(error){
+      console.error(error)
+      setError(
+        "Authentication server unavailable"
+      )
+    }
+    finally{
+      setIsLoading(false)
+    }
+
+  }
   return (
     <div className="relative min-h-screen flex items-center justify-center bg-[#0D0D0F] overflow-hidden">
       {/* Animated background grid */}
@@ -162,14 +242,7 @@ export default function LoginPage() {
             </div>
 
             {/* Forgot Password */}
-            <div className="flex justify-end">
-              <button
-                type="button"
-                className="text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                Forgot password?
-              </button>
-            </div>
+            
 
             {/* Submit */}
             <Button
@@ -193,12 +266,7 @@ export default function LoginPage() {
           </form>
 
           {/* Security Notice */}
-          <div className="mt-6 pt-6 border-t border-border">
-            <div className="flex items-center justify-center gap-2 text-xs text-muted-foreground">
-              <Lock className="h-3 w-3" />
-              <span>Secured with 256-bit encryption</span>
-            </div>
-          </div>
+          
         </CardContent>
       </Card>
 

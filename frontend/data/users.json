@@ -1,0 +1,8 @@
+[
+    {
+      "id": 1,
+      "email": "admin@aiids.com",
+      "passwordHash": "$2a$12$nfN7eEuZXecgIPgvYa9Jn.gUYje6TDQQYIrgLO5ZOUkWMPiXYd59u",
+      "role": "admin"
+    }
+  ]

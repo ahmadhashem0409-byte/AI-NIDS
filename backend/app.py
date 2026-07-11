@@ -3,13 +3,13 @@
 #   GET /logs?date=YYYY-MM-DD   → returns all flow records for a given date
 #   GET /alerts?date=YYYY-MM-DD → returns only attack records for a given date
 # Default date for both endpoints is today if no date parameter is provided.
-
+import subprocess
 import os                          # for building file paths that work on any machine
 from datetime import date          # for getting today's date dynamically
-from flask import Flask, jsonify, request   # Flask core: app, JSON responses, request parsing
+from flask import Flask, jsonify, request, abort  # Flask core: app, JSON responses, request parsing
 from flask_cors import CORS        # allows Next.js frontend (different port) to call this API
 import pandas as pd                # for reading and filtering the predictions CSV
-
+import json
 
 # ── App setup ────────────────────────────────────────────────────────────────
 
@@ -32,6 +32,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Go one level up from backend/ to reach the project root, then into database/
 # Result: C:\Users\Lenovo\Desktop\Project\AI-based-IDS\database
 DATABASE_DIR = os.path.join(BASE_DIR, '..', 'database')
+BLOCKED_IP_FILE = os.path.join(BASE_DIR, "blocked-ips.json")
 
 
 # ── Helper function ───────────────────────────────────────────────────────────
@@ -131,10 +132,11 @@ def get_alerts():
     return jsonify(alerts_df.to_dict(orient="records"))
 
 
-# ── Entry point ───────────────────────────────────────────────────────────────
 
+
+
+# ─────────────────────────────────────────
+# RUN SERVER
+# ─────────────────────────────────────────
 if __name__ == "__main__":
-    # debug=True: auto-restarts on code changes, shows detailed error pages
-    # Set to False before any real deployment
-    # port=5000: frontend should call http://localhost:5000/logs and /alerts
     app.run(debug=True, port=5000)
