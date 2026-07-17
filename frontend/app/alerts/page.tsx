@@ -114,7 +114,7 @@ export default function AlertsPage() {
               </thead>
 
               <tbody>
-                {attacks.map((log, i) => {
+                {[...attacks].reverse().map((log, i) => {
                   const ip = log['Src IP']
 
                   return (
@@ -125,8 +125,13 @@ export default function AlertsPage() {
                       <td className="p-3 text-gray-300">{log.Timestamp}</td>
                       <td className="p-3">{ip}</td>
                       <td className="p-3">{log['Dst IP']}</td>
-                      <td className="p-3 text-gray-400">{log.Protocol}</td>
-
+                     <td className="p-3 text-gray-400">
+                      {Number(log.Protocol) === 6
+                        ? 'TCP'
+                        : Number(log.Protocol) === 17
+                        ? 'UDP'
+                        : log.Protocol}
+                    </td>
                       <td className="p-3 text-red-400 font-semibold">
                         {log.Prediction}
                       </td>

@@ -157,7 +157,7 @@ export default function DashboardPage() {
 
               <tbody>
 
-                {logs.map((log, i) => (
+                 {[...logs].reverse().map((log, i) => (
 
                   <tr
                     key={i}
@@ -188,8 +188,12 @@ export default function DashboardPage() {
 
 
                     <td className="p-3 text-gray-400">
-                      {log.Protocol}
-                    </td>
+                    {log.Protocol === 6
+                      ? 'TCP'
+                      : log.Protocol === 17
+                      ? 'UDP'
+                      : log.Protocol}
+                  </td>
 
 
                     <td

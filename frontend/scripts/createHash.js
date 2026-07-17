@@ -1,6 +1,6 @@
 const bcrypt = require("bcrypt");
 
-const password = "Admin123";
+const password = "password";
 
 bcrypt.hash(password, 10)
 .then(hash => {
